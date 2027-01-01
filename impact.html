@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the community impact, development vision and achievements of INNER CITY COMMUNITY FOUNDATION.">
+  <title>Our Impact & Achievements | INNER CITY COMMUNITY FOUNDATION</title>
+
+  <style>
+    :root {
+      --blue: #142b60;
+      --deep-blue: #0b1d43;
+      --gold: #d9ad43;
+      --light-gold: #f6e8bf;
+      --white: #ffffff;
+      --cream: #faf8f2;
+      --text: #333b4b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 4px solid var(--gold);
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .brand img {
+      width: 76px;
+      height: 76px;
+      object-fit: contain;
+    }
+
+    .brand h1 {
+      color: var(--blue);
+      font-size: 19px;
+      line-height: 1.3;
+    }
+
+    .brand p {
+      color: #a47b20;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: var(--blue);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #b68b2c;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #0b1d43, #193b78);
+      color: var(--white);
+      text-align: center;
+      padding: 95px 20px;
+      border-bottom: 7px solid var(--gold);
+    }
+
+    .hero .eyebrow {
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 3px;
+      font-size: 13px;
+    }
+
+    .hero h2 {
+      font-size: clamp(34px, 6vw, 55px);
+      line-height: 1.2;
+      margin: 18px 0;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      font-size: 17px;
+      color: #edf1fa;
+    }
+
+    .gold-button {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--deep-blue);
+      padding: 13px 27px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .gold-button:hover {
+      background: var(--light-gold);
+    }
+
+    section {
+      padding: 75px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 42px;
+    }
+
+    .section-heading span {
+      color: #a47b20;
+      font-weight: bold;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .section-heading h2 {
+      color: var(--blue);
+      font-size: 32px;
+      margin: 8px 0 13px;
+    }
+
+    .section-heading p {
+      font-size: 16px;
+    }
+
+    .intro {
+      background: var(--cream);
+    }
+
+    .intro-content {
+      max-width: 950px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .intro-content h2 {
+      color: var(--blue);
+      font-size: 30px;
+      margin-bottom: 18px;
+    }
+
+    .intro-content p {
+      margin-bottom: 15px;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .impact-card {
+      background: var(--white);
+      border: 1px solid #e9e3d5;
+      border-top: 5px solid var(--gold);
+      border-radius: 9px;
+      padding: 30px 25px;
+      box-shadow: 0 5px 18px rgba(11, 29, 67, 0.06);
+    }
+
+    .impact-card .number {
+      color: var(--gold);
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .impact-card h3 {
+      color: var(--blue);
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    .impact-card p {
+      font-size: 15px;
+    }
+
+    .stories {
+      background: var(--cream);
+    }
+
+    .story-panel {
+      max-width: 1000px;
+      margin: auto;
+      background: var(--white);
+      border-left: 6px solid var(--gold);
+      border-radius: 8px;
+      padding: 35px;
+      text-align: center;
+    }
+
+    .story-panel h3 {
+      color: var(--blue);
+      font-size: 24px;
+      margin-bottom: 14px;
+    }
+
+    .achievements {
+      background: var(--blue);
+      color: var(--white);
+    }
+
+    .achievements .section-heading h2 {
+      color: var(--white);
+    }
+
+    .achievements .section-heading p {
+      color: #e5eaf5;
+    }
+
+    .achievement-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .achievement-card {
+      padding: 25px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 8px;
+      background: rgba(255,255,255,0.06);
+    }
+
+    .achievement-card h3 {
+      color: var(--gold);
+      margin-bottom: 9px;
+    }
+
+    .partners {
+      background: var(--white);
+    }
+
+    .partner-panel {
+      max-width: 1000px;
+      margin: auto;
+      padding: 35px;
+      background: var(--light-gold);
+      border-radius: 9px;
+      text-align: center;
+    }
+
+    .partner-panel h3 {
+      color: var(--blue);
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .vision {
+      background: var(--cream);
+    }
+
+    .vision-content {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .vision-content h2 {
+      color: var(--blue);
+      font-size: 32px;
+      margin-bottom: 17px;
+    }
+
+    .vision-content p {
+      margin-bottom: 15px;
+    }
+
+    .call-to-action {
+      background: linear-gradient(120deg, #0b1d43, #193b78);
+      color: var(--white);
+      text-align: center;
+      padding: 70px 20px;
+      border-top: 6px solid var(--gold);
+    }
+
+    .call-to-action h2 {
+      color: var(--gold);
+      font-size: 31px;
+      margin-bottom: 15px;
+    }
+
+    .call-to-action p {
+      max-width: 750px;
+      margin: 0 auto 25px;
+    }
+
+    footer {
+      background: var(--deep-blue);
+      color: var(--white);
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 13px;
+    }
+
+    footer .motto {
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 800px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .brand {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 55px 6%;
+      }
+
+      .impact-grid,
+      .achievement-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 70px 18px;
+      }
+
+      .section-heading h2 {
+        font-size: 27px;
+      }
+
+      .story-panel,
+      .partner-panel {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">
+      <img src="assets/icf-official-circular-logo.png"
+           alt="INNER CITY COMMUNITY FOUNDATION official logo">
+      <div>
+        <h1>INNER CITY COMMUNITY FOUNDATION</h1>
+        <p>BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+      </div>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="sustainability.html">Sustainability</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="eyebrow">OUR IMPACT • OUR PEOPLE • OUR FUTURE</p>
+      <h2>OUR IMPACT &amp; ACHIEVEMENTS</h2>
+      <p>
+        Building stronger communities, creating opportunities
+        and working towards a better future for all.
+      </p>
+      <a href="#community-impact" class="gold-button">
+        EXPLORE OUR IMPACT
+      </a>
+    </section>
+
+    <section class="intro">
+      <div class="intro-content">
+        <h2>Making a Difference Together</h2>
+        <p>
+          At INNER CITY COMMUNITY FOUNDATION, we believe that
+          stronger communities are built through compassion,
+          collaboration, opportunity and sustainable development.
+        </p>
+        <p>
+          Our commitment is to support vulnerable communities,
+          encourage meaningful participation and promote initiatives
+          that contribute to a brighter and more inclusive future.
+        </p>
+      </div>
+    </section>
+
+    <section id="community-impact">
+      <div class="section-heading">
+        <span>OUR COMMITMENT</span>
+        <h2>Our Community Impact</h2>
+        <p>
+          Our work is guided by the belief that every community
+          deserves opportunities to grow, develop and thrive.
+        </p>
+      </div>
+
+      <div class="impact-grid">
+        <article class="impact-card">
+          <div class="number">01</div>
+          <h3>Community Support</h3>
+          <p>
+            Promoting community-based support and initiatives
+            that respond to the needs of vulnerable people.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <div class="number">02</div>
+          <h3>Education &amp; Skills</h3>
+          <p>
+            Encouraging learning, skills development and
+            opportunities for personal growth.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <div class="number">03</div>
+          <h3>Community Development</h3>
+          <p>
+            Supporting activities that encourage stronger,
+            more connected and resilient communities.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <div class="number">04</div>
+          <h3>Partnerships</h3>
+          <p>
+            Encouraging collaboration with organisations,
+            institutions and individuals who share our vision.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <div class="number">05</div>
+          <h3>Empowerment</h3>
+          <p>
+            Promoting participation, confidence and opportunities
+            for people to contribute to their communities.
+          </p>
+        </article>
+
+        <article class="impact-card">
+          <div class="number">06</div>
+          <h3>Sustainability</h3>
+          <p>
+            Developing sustainable approaches that can help
+            strengthen community initiatives over time.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stories">
+      <div class="section-heading">
+        <span>PEOPLE &amp; COMMUNITIES</span>
+        <h2>Our Stories</h2>
+        <p>
+          Behind every meaningful community initiative are people,
+          experiences and the determination to create positive change.
+        </p>
+      </div>
+
+      <div class="story-panel">
+        <h3>Every Community Has a Story Worth Sharing</h3>
+        <p>
+          We believe that the voices and experiences of individuals
+          and communities matter. This space will celebrate genuine
+          stories, community experiences, volunteer contributions
+          and lessons from our work.
+        </p>
+        <p>
+          As our initiatives develop, we look forward to sharing
+          documented stories that reflect the people and communities
+          at the heart of our foundation.
+        </p>
+      </div>
+    </section>
+
+    <section class="achievements">
+      <div class="section-heading">
+        <span>PROGRESS &amp; DEVELOPMENT</span>
+        <h2>Our Achievements</h2>
+        <p>
+          We value meaningful progress, responsible action
+          and the commitment to building lasting foundations
+          for community development.
+        </p>
+      </div>
+
+      <div class="achievement-grid">
+        <article class="achievement-card">
+          <h3>Building Our Foundation</h3>
+          <p>
+            Establishing an organisational platform dedicated
+            to community support and development.
+          </p>
+        </article>
+
+        <article class="achievement-card">
+          <h3>Developing Our Programmes</h3>
+          <p>
+            Creating a framework for community initiatives,
+            sustainability and long-term development.
+          </p>
+        </article>
+
+        <article class="achievement-card">
+          <h3>Strengthening Our Presence</h3>
+          <p>
+            Building connections and opportunities for
+            engagement across communities and countries.
+          </p>
+        </article>
+
+        <article class="achievement-card">
+          <h3>Looking Towards the Future</h3>
+          <p>
+            Working towards meaningful partnerships and
+            sustainable opportunities for greater community impact.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="partners">
+      <div class="section-heading">
+        <span>WORKING TOGETHER</span>
+        <h2>Our Partners</h2>
+        <p>
+          Strong partnerships can help turn shared vision
+          into meaningful community opportunities.
+        </p>
+      </div>
+
+      <div class="partner-panel">
+        <h3>Partnership for Greater Impact</h3>
+        <p>
+          We welcome opportunities to connect with corporate
+          organisations, charitable institutions, development
+          agencies, community groups and individuals who share
+          our commitment to building stronger communities.
+        </p>
+      </div>
+    </section>
+
+    <section class="vision">
+      <div class="vision-content">
+        <span style="color:#a47b20;font-weight:bold;letter-spacing:2px;">
+          THE ROAD AHEAD
+        </span>
+        <h2>Our Future Vision</h2>
+        <p>
+          Our vision is to contribute to a future where vulnerable
+          communities have greater access to support, opportunities,
+          skills development and sustainable development initiatives.
+        </p>
+        <p>
+          Through responsible leadership, meaningful partnerships
+          and community participation, INNER CITY COMMUNITY FOUNDATION
+          aims to strengthen its contribution to communities in Ghana
+          and across other African countries, while building
+          international connections.
+        </p>
+      </div>
+    </section>
+
+    <section class="call-to-action">
+      <h2>Be Part of the Change</h2>
+      <p>
+        Every meaningful partnership, act of support and contribution
+        can help create opportunities for stronger communities.
+        Join us in building a better tomorrow.
+      </p>
+      <a class="gold-button"
+         href="mailto:innercityfund7@gmail.com?subject=Partnership%20and%20Collaboration%20Enquiry">
+        PARTNER WITH US
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2027 INNER CITY COMMUNITY FOUNDATION. All Rights Reserved.</p>
+    <p class="motto">BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+  </footer>
+
+</body>
+</html>
