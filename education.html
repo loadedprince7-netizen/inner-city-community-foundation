@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Every Child, Every Opportunity - INNER CITY COMMUNITY FOUNDATION's Educational Support Programme supporting children with learning materials and creative opportunities.">
+  <title>Every Child, Every Opportunity | INNER CITY COMMUNITY FOUNDATION</title>
+
+  <style>
+    :root {
+      --blue: #102b63;
+      --gold: #d5a62e;
+      --cream: #fffaf0;
+      --white: #ffffff;
+      --text: #303744;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    header {
+      background: var(--blue);
+      color: var(--white);
+      padding: 22px 6%;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .logo {
+      width: 105px;
+      height: 105px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: 25px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #f5d77e;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    nav {
+      background: #0b204c;
+      padding: 13px 5%;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102b63, #234987);
+      color: white;
+      text-align: center;
+      padding: 75px 8%;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 7%;
+    }
+
+    .section h2 {
+      color: var(--blue);
+      font-size: 29px;
+      margin-bottom: 18px;
+    }
+
+    .section h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .gold-line {
+      width: 75px;
+      height: 4px;
+      background: var(--gold);
+      margin: 12px 0 25px;
+    }
+
+    .cream {
+      background: var(--cream);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    }
+
+    .card h3 {
+      font-size: 19px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-top: 12px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .highlight {
+      background: var(--blue);
+      color: white;
+      padding: 35px;
+      border-left: 6px solid var(--gold);
+      border-radius: 8px;
+      margin-top: 25px;
+    }
+
+    .highlight h3 {
+      color: #f5d77e;
+    }
+
+    .contact-link {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--blue);
+      text-decoration: none;
+      padding: 13px 24px;
+      border-radius: 5px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #0b204c;
+      color: white;
+      text-align: center;
+      padding: 28px 6%;
+      border-top: 5px solid var(--gold);
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    footer .motto {
+      color: #f5d77e;
+      font-weight: bold;
+    }
+
+    @media (max-width: 650px) {
+      nav a {
+        display: inline-block;
+        margin: 6px 8px;
+      }
+
+      .hero {
+        padding: 55px 7%;
+      }
+
+      .section {
+        padding: 40px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="assets/icf-official-circular-logo.png"
+         alt="INNER CITY COMMUNITY FOUNDATION official logo"
+         class="logo">
+
+    <h1>INNER CITY COMMUNITY FOUNDATION</h1>
+    <p>BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="sustainability.html">Sustainability</a>
+    <a href="impact.html">Our Impact</a>
+    <a href="faq.html">FAQ</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>EVERY CHILD, EVERY OPPORTUNITY</h2>
+    <p><strong>Educational Support Programme</strong></p>
+    <p>Every child deserves the tools to learn, grow and succeed.</p>
+  </section>
+
+  <section class="section">
+    <h2>Opening Doors Through Education</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      Every Child, Every Opportunity is an educational support programme
+      of INNER CITY COMMUNITY FOUNDATION, created to help children in
+      underserved communities access essential learning materials and
+      opportunities for personal development.
+    </p>
+
+    <p style="margin-top:15px;">
+      Our initial focus is on public schools in rural villages and
+      underserved neighbourhoods in Ghana, particularly upper-primary
+      pupils who may not have adequate stationery and learning resources.
+      We hope to extend this support to other African communities as
+      opportunities and partnerships develop.
+    </p>
+
+    <p style="margin-top:15px;">
+      We believe every child deserves encouragement, dignity and a fair
+      opportunity to discover their abilities. No child should feel
+      excluded because of their circumstances.
+    </p>
+  </section>
+
+  <section class="section cream">
+    <h2>Our Four Educational Pillars</h2>
+    <div class="gold-line"></div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. Essential School Supplies</h3>
+        <p>Providing practical learning materials to help children participate confidently in school.</p>
+        <ul>
+          <li>Exercise books</li>
+          <li>Pens and pencils</li>
+          <li>Erasers and sharpeners</li>
+          <li>Rulers and mathematical sets</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>2. Reading and Literacy</h3>
+        <p>Encouraging a love of reading and helping children strengthen their communication skills.</p>
+        <ul>
+          <li>Age-appropriate reading books</li>
+          <li>Reading practice materials</li>
+          <li>Vocabulary activities</li>
+          <li>Creative writing exercises</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>3. Mathematics and Practical Learning</h3>
+        <p>Supporting children to build confidence through practice and practical learning.</p>
+        <ul>
+          <li>Mathematics workbooks</li>
+          <li>Number and problem-solving activities</li>
+          <li>Practical learning resources</li>
+          <li>Educational exercises</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>4. Creativity and Personal Development</h3>
+        <p>Giving children opportunities to explore their interests, talents and imagination.</p>
+        <ul>
+          <li>Art and drawing materials</li>
+          <li>Creative crafts</li>
+          <li>Teamwork activities</li>
+          <li>Confidence-building experiences</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How the Programme Works</h2>
+    <div class="gold-line"></div>
+
+    <p>We aim to make educational support practical, responsible and responsive to the needs of each school.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>1. Listen and Assess</h3>
+        <p>Engage headteachers and school representatives to understand the learning materials pupils need.</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Prepare Learning Packs</h3>
+        <p>Organise appropriate stationery, books and educational resources according to identified needs and available support.</p>
+      </div>
+
+      <div class="card">
+        <h3>3. Support with Dignity</h3>
+        <p>Distribute materials respectfully, without embarrassing or labelling any child.</p>
+      </div>
+
+      <div class="card">
+        <h3>4. Follow Up</h3>
+        <p>Work with schools to understand how the resources are being used and identify future needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <h2>Young Creative Minds – Fashion &amp; Design Education</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      Every child has the potential to create, imagine and express ideas.
+      Through Young Creative Minds, we aim to introduce children to
+      age-appropriate fashion, design and creative activities.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Fashion Illustration</h3>
+        <p>Introducing children to drawing, colours, patterns and simple design ideas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Textiles and Fabrics</h3>
+        <p>Exploring different fabrics, textures, materials and how they can be used creatively.</p>
+      </div>
+
+      <div class="card">
+        <h3>Craft and Basic Sewing</h3>
+        <p>Encouraging creativity through safe, supervised and age-appropriate practical activities.</p>
+      </div>
+
+      <div class="card">
+        <h3>Creative Reuse</h3>
+        <p>Showing children how reusable materials can inspire imaginative projects and reduce waste.</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <h3>Discovering Talent, Building Confidence</h3>
+      <p>
+        We hope to work with creative volunteers, educators and emerging
+        designers to help children discover interests and develop skills
+        that may inspire future opportunities.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Working Together for Children</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      The success of this programme depends on cooperation with schools,
+      teachers, volunteers, community leaders, sponsors and organisations
+      that believe in equal educational opportunity.
+    </p>
+
+    <p style="margin-top:15px;">
+      We welcome responsible partnerships and voluntary contributions
+      that can help provide learning materials, creative resources and
+      meaningful educational experiences for children.
+    </p>
+
+    <a class="contact-link" href="mailto:innercityfund7@gmail.com">
+      Contact Us About the Programme
+    </a>
+  </section>
+
+  <footer>
+    <p><strong>INNER CITY COMMUNITY FOUNDATION</strong></p>
+    <p class="motto">BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+    <p>Every Child, Every Opportunity – Educational Support Programme</p>
+    <p>&copy; 2027 INNER CITY COMMUNITY FOUNDATION. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
