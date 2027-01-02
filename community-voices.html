@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Community Voices - Share your ideas, concerns, skills and positive stories with INNER CITY COMMUNITY FOUNDATION.">
+  <title>Community Voices | INNER CITY COMMUNITY FOUNDATION</title>
+
+  <style>
+    :root {
+      --blue: #102b63;
+      --dark-blue: #0b204c;
+      --gold: #d5a62e;
+      --cream: #fffaf0;
+      --white: #ffffff;
+      --text: #303744;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+    }
+
+    header {
+      background: var(--blue);
+      color: var(--white);
+      padding: 22px 6%;
+      text-align: center;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .logo {
+      width: 105px;
+      height: 105px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: 25px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #f5d77e;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    nav {
+      background: var(--dark-blue);
+      padding: 13px 5%;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102b63, #234987);
+      color: white;
+      text-align: center;
+      padding: 75px 8%;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .hero .eyebrow {
+      color: #f5d77e;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .hero h2 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 7%;
+    }
+
+    .section h2 {
+      color: var(--blue);
+      font-size: 29px;
+      margin-bottom: 18px;
+    }
+
+    .section h3 {
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .gold-line {
+      width: 75px;
+      height: 4px;
+      background: var(--gold);
+      margin: 12px 0 25px;
+    }
+
+    .cream {
+      background: var(--cream);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      border-top: 4px solid var(--gold);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-number {
+      color: var(--gold);
+      font-size: 25px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 19px;
+    }
+
+    .card p {
+      flex-grow: 1;
+    }
+
+    .card-link,
+    .contact-link {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--blue);
+      text-decoration: none;
+      padding: 11px 19px;
+      border-radius: 5px;
+      font-weight: bold;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .card-link:hover,
+    .contact-link:hover {
+      background: #edc75d;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .step {
+      padding: 20px;
+      background: var(--cream);
+      border-left: 4px solid var(--gold);
+      border-radius: 6px;
+    }
+
+    .step h3 {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: var(--blue);
+      color: white;
+      padding: 35px;
+      border-left: 6px solid var(--gold);
+      border-radius: 8px;
+      margin-top: 25px;
+    }
+
+    .highlight h3 {
+      color: #f5d77e;
+    }
+
+    .highlight p {
+      margin-top: 10px;
+    }
+
+    .get-involved {
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .get-involved .gold-line {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      background: var(--dark-blue);
+      color: white;
+      text-align: center;
+      padding: 28px 6%;
+      border-top: 5px solid var(--gold);
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    footer .motto {
+      color: #f5d77e;
+      font-weight: bold;
+    }
+
+    @media (max-width: 650px) {
+      nav a {
+        display: inline-block;
+        margin: 6px 8px;
+      }
+
+      .hero {
+        padding: 55px 7%;
+      }
+
+      .section {
+        padding: 40px 7%;
+      }
+
+      header h1 {
+        font-size: 21px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <img src="assets/icf-official-circular-logo.png"
+         alt="INNER CITY COMMUNITY FOUNDATION official logo"
+         class="logo">
+
+    <h1>INNER CITY COMMUNITY FOUNDATION</h1>
+    <p>BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="education.html">Education</a>
+    <a href="sustainability.html">Sustainability</a>
+    <a href="impact.html">Our Impact</a>
+    <a href="faq.html">FAQ</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <p class="eyebrow">YOUR VOICE . YOUR IDEAS . OUR COMMUNITIES</p>
+    <h2>WELCOME TO COMMUNITY VOICES</h2>
+    <p>
+      Every community has a story. Every person has a voice.
+      Together, we can share ideas, encourage positive action
+      and help build stronger communities.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Your Voice Matters</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      Community Voices is an engagement initiative of INNER CITY
+      COMMUNITY FOUNDATION that welcomes people to share their
+      experiences, ideas, concerns, skills and positive stories.
+    </p>
+
+    <p style="margin-top:15px;">
+      We believe meaningful community development begins with listening.
+      By hearing from individuals and communities, we can better
+      understand local priorities, encourage participation and explore
+      practical ways of making a positive difference.
+    </p>
+
+    <p style="margin-top:15px;">
+      Whether you are a student, parent, teacher, professional,
+      volunteer, community leader or simply someone who cares,
+      your contribution is welcome.
+    </p>
+  </section>
+
+  <section class="section cream">
+    <h2>How Would You Like to Participate?</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      There are different ways to take part. Choose the area that
+      best reflects what you would like to share with us.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>Share a Community Concern</h3>
+        <p>
+          Tell us about a challenge affecting your community.
+          This could relate to education, sanitation, youth
+          development, access to learning resources or other
+          local concerns.
+        </p>
+        <a class="card-link"
+           href="mailto:innercityfund7@gmail.com?subject=Community%20Voices%20-%20Community%20Concern">
+          Share a Concern
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Share an Idea</h3>
+        <p>
+          Have an idea that could improve your neighbourhood,
+          support young people, strengthen education or bring
+          people together? We would be pleased to hear it.
+        </p>
+        <a class="card-link"
+           href="mailto:innercityfund7@gmail.com?subject=Community%20Voices%20-%20Share%20an%20Idea">
+          Share Your Idea
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="card-number">03</div>
+        <h3>Volunteer Your Skills</h3>
+        <p>
+          Are you a teacher, student, designer, artist,
+          professional or someone with useful skills and
+          experience? Let us know how you may wish to contribute.
+        </p>
+        <a class="card-link"
+           href="mailto:innercityfund7@gmail.com?subject=Community%20Voices%20-%20Volunteer%20Your%20Skills">
+          Offer Your Skills
+        </a>
+      </div>
+
+      <div class="card">
+        <div class="card-number">04</div>
+        <h3>Share a Positive Story</h3>
+        <p>
+          Tell us about a community achievement, an inspiring
+          individual, a local initiative or an example of people
+          working together to create positive change.
+        </p>
+        <a class="card-link"
+           href="mailto:innercityfund7@gmail.com?subject=Community%20Voices%20-%20Positive%20Story">
+          Share a Story
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What Happens Next?</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      We want participation to be meaningful, respectful and
+      responsible. When you contact us:
+    </p>
+
+    <div class="steps">
+      <div class="step">
+        <h3>1. You Share</h3>
+        <p>
+          Send us your concern, idea, skills or positive story
+          through the relevant email link.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>2. We Listen</h3>
+        <p>
+          The foundation reviews the information and considers
+          its relevance to our community work.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>3. We Explore</h3>
+        <p>
+          Where appropriate, we may explore possible next steps,
+          partnerships or opportunities for participation.
+        </p>
+      </div>
+
+      <div class="step">
+        <h3>4. We Encourage</h3>
+        <p>
+          We aim to promote constructive ideas, responsible
+          participation and positive community connections.
+        </p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <h3>Important: Your Contribution Deserves Respect</h3>
+      <p>
+        Sharing a concern or idea does not automatically mean that
+        assistance or funding can be provided. Every submission
+        will be considered in light of the foundation's purpose,
+        available resources and capacity.
+      </p>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <h2>Protecting People and Their Stories</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      We are committed to treating contributions with care and
+      respect. Please do not send private information about
+      another person without their permission.
+    </p>
+
+    <p style="margin-top:15px;">
+      Children's names, photographs, personal details and stories
+      must be handled with particular care. We will seek the
+      appropriate permission before considering any story or
+      photograph for public sharing.
+    </p>
+
+    <p style="margin-top:15px;">
+      We welcome positive stories, but protecting people's dignity,
+      safety and privacy must always come first.
+    </p>
+  </section>
+
+  <section class="section get-involved">
+    <h2>Be Part of the Conversation</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      Stronger communities grow when people listen, participate
+      and work together. Your voice could help inspire an idea,
+      encourage collaboration or highlight a positive change.
+    </p>
+
+    <p style="margin-top:15px;">
+      We invite you to connect with INNER CITY COMMUNITY FOUNDATION
+      and become part of the Community Voices initiative.
+    </p>
+
+    <a class="contact-link"
+       href="mailto:innercityfund7@gmail.com?subject=Community%20Voices%20-%20I%20Would%20Like%20to%20Participate">
+      CONTACT US TO PARTICIPATE
+    </a>
+  </section>
+
+  <footer>
+    <p><strong>INNER CITY COMMUNITY FOUNDATION</strong></p>
+    <p class="motto">BUILDING COMMUNITIES FOR A BETTER TOMORROW</p>
+    <p>Community Voices – Your Voice. Your Ideas. Our Communities.</p>
+    <p>&copy; 2027 INNER CITY COMMUNITY FOUNDATION. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
